@@ -30,7 +30,7 @@ def muat_model():
     return tf.keras.models.load_model(MODEL_PATH)
 
 
-st.title("🐟 Cek Kesegaran Ikan")
+st.title("🐟 Mendeteksi Kesegaran Ikan")
 utama, kanan = st.columns([3, 1], gap="large")
 
 with kanan:

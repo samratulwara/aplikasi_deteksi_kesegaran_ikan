@@ -1,4 +1,8 @@
+--extra-index-url https://download.pytorch.org/whl/cpu
 streamlit
-tensorflow-cpu
-pillow
+tensorflow
 numpy
+pillow
+torch
+torchvision
+ultralytics

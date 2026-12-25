@@ -110,4 +110,4 @@ with utama:
             st.progress(float(n), text=f"{nama.replace('_', ' ')}: {n:.0%}")
 
         if not kotak:
-            st.caption("Ikan satuan tidak ditemukan, jadi seluruh foto dinilai sekaligus.")
+            st.caption("")

@@ -105,5 +105,9 @@ with utama:
         else:
             st.warning(f"Hasil: CAMPURAN, {tidak} dari {jumlah} bagian terdeteksi tidak segar")
 
+        # Rata-rata probabilitas dari semua bagian yang dinilai
+        for nama, n in zip(CLASS_NAMES, np.mean(nilai, axis=0)):
+            st.progress(float(n), text=f"{nama.replace('_', ' ')}: {n:.0%}")
+
         if not kotak:
             st.caption("Ikan satuan tidak ditemukan, jadi seluruh foto dinilai sekaligus.")
